@@ -644,8 +644,8 @@
 </span><span id="__span-0-71"><a id="__codelineno-0-71" name="__codelineno-0-71" href="#__codelineno-0-71"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Sintaxi incorrecta. Heu d&#39;indicar una URL i un nom de fitxer&quot;</span><span class="p">);</span>
 </span><span id="__span-0-72"><a id="__codelineno-0-72" name="__codelineno-0-72" href="#__codelineno-0-72"></a><span class="w">        </span><span class="k">else</span><span class="p">{</span>
 </span><span id="__span-0-73"><a id="__codelineno-0-73" name="__codelineno-0-73" href="#__codelineno-0-73"></a><span class="w">            </span><span class="c1">// Exemles d&#39;urls:</span>
-</span><span id="__span-0-74"><a id="__codelineno-0-74" name="__codelineno-0-74" href="#__codelineno-0-74"></a><span class="w">            </span><span class="c1">//String url=&quot;http://joamuran.net/docencia/psp&quot;;</span>
-</span><span id="__span-0-75"><a id="__codelineno-0-75" name="__codelineno-0-75" href="#__codelineno-0-75"></a><span class="w">            </span><span class="c1">//String url2=&quot;http://joamuran.net/docencia/psp/u1/img/estats.png&quot;;</span>
+</span><span id="__span-0-74"><a id="__codelineno-0-74" name="__codelineno-0-74" href="#__codelineno-0-74"></a><span class="w">            </span><span class="c1">//String url=&quot;https://jbonache.github.io/PSP/ud1/img/1/EstadosProcesos.png&quot;;</span>
+</span><span id="__span-0-75"><a id="__codelineno-0-75" name="__codelineno-0-75" href="#__codelineno-0-75"></a><span class="w">            </span><span class="c1">//String nomfile=&quot;imatge_processos.png&quot;;</span>
 </span><span id="__span-0-76"><a id="__codelineno-0-76" name="__codelineno-0-76" href="#__codelineno-0-76"></a><span class="w">            </span><span class="n">dMan</span><span class="p">.</span><span class="na">download</span><span class="p">(</span><span class="n">arguments</span><span class="o">[</span><span class="mi">0</span><span class="o">]</span><span class="p">,</span><span class="w"> </span><span class="n">arguments</span><span class="o">[</span><span class="mi">1</span><span class="o">]</span><span class="p">);</span>
 </span><span id="__span-0-77"><a id="__codelineno-0-77" name="__codelineno-0-77" href="#__codelineno-0-77"></a><span class="w">        </span><span class="p">}</span>
 </span><span id="__span-0-78"><a id="__codelineno-0-78" name="__codelineno-0-78" href="#__codelineno-0-78"></a>
@@ -742,7 +742,7 @@
 </span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>Excepción<span class="w"> </span>en<span class="w"> </span>la<span class="w"> </span>conexión:<span class="w"> </span>Se<span class="w"> </span>ha<span class="w"> </span>rehusado<span class="w"> </span>la<span class="w"> </span>conexión<span class="w"> </span><span class="o">(</span>Connection<span class="w"> </span>refused<span class="o">)</span>
 </span></code></pre></div>
 <h3 id="us-de-sockets-per-a-enviar-i-rebre-informacio">Ús de sockets per a enviar i rebre informació</h3>
-<p>La classe <code>Socket</code> ens ofereix els mètodes <code>getInputStream</code> i <code>getOutputStream</code> que ens ofereixen <em>fluxos orientats a bytes</em> per a llegir i escriure de l'i al socket, respectivament.</p>
+<p>La classe <code>Socket</code> ens ofereix els mètodes <code>getInputStream</code> i <code>getOutputStream</code> que ens ofereixen <em>fluxos orientats a bytes</em> per a llegir i escriure del i al socket, respectivament.</p>
 <p>Modificarem l'exemple anterior per a llegir el contingut d'un document indicat per la línia d'ordres, de la següent manera:</p>
 <div class="language-sh highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>$<span class="w"> </span>java<span class="w"> </span>ConnectAndShow<span class="w"> </span>moodle.ieseljust.com<span class="w"> </span><span class="m">80</span><span class="w"> </span><span class="s2">&quot;&quot;</span>
 </span></code></pre></div>
@@ -858,9 +858,9 @@
 </span></code></pre></div>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p><strong>try-wih-resources</strong></p>
+<p><strong>try-with-resources</strong></p>
 <p>Els recursos de tipus <em>Socket</em> com altres recursos que utilitzen <em>Streams</em> (fitxers, Scanner...) requereixen del seu tancament immediatament després del seu ús </p>
-<p>Per a ajudar-nos a tancar aquest tipus de recursos, Java ens ofereix la declaració <em>try-with-resources</em>, en la qual especifiquem un recurs que haurà de tancar-se després del seu uso.la sintaxi de la declaració <em>try-with
+<p>Per a ajudar-nos a tancar aquest tipus de recursos, Java ens ofereix la declaració <em>try-with-resources</em>, en la qual especifiquem un recurs que haurà de tancar-se després del seu ús. La sintaxi de la declaració <em>try-with
 -resouceses</em> la següent:</p>
 <p><div class="language-java highlight"><pre><span></span><code><span id="__span-19-1"><a id="__codelineno-19-1" name="__codelineno-19-1" href="#__codelineno-19-1"></a><span class="k">try</span><span class="p">(</span><span class="n">Declaración_e_inicialización_de_recursos</span><span class="p">){</span>
 </span><span id="__span-19-2"><a id="__codelineno-19-2" name="__codelineno-19-2" href="#__codelineno-19-2"></a><span class="w">    </span><span class="p">...</span>
@@ -1014,7 +1014,7 @@ Com veiem, el mètode <code>accept</code> ha d'estar dins del bucle infinit a l'
 </span><span id="__span-26-13"><a id="__codelineno-26-13" name="__codelineno-26-13" href="#__codelineno-26-13"></a><span class="w">    </span><span class="kd">public</span><span class="w"> </span><span class="kd">static</span><span class="w"> </span><span class="kt">void</span><span class="w"> </span><span class="nf">main</span><span class="p">(</span><span class="n">String</span><span class="o">[]</span><span class="w"> </span><span class="n">args</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
 </span><span id="__span-26-14"><a id="__codelineno-26-14" name="__codelineno-26-14" href="#__codelineno-26-14"></a>
 </span><span id="__span-26-15"><a id="__codelineno-26-15" name="__codelineno-26-15" href="#__codelineno-26-15"></a><span class="w">        </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="n">args</span><span class="p">.</span><span class="na">length</span><span class="o">!=</span><span class="mi">2</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-26-16"><a id="__codelineno-26-16" name="__codelineno-26-16" href="#__codelineno-26-16"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Has d&#39;indicar una adreça web i un misstge&quot;</span><span class="p">);</span>
+</span><span id="__span-26-16"><a id="__codelineno-26-16" name="__codelineno-26-16" href="#__codelineno-26-16"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">out</span><span class="p">.</span><span class="na">println</span><span class="p">(</span><span class="s">&quot;Has d&#39;indicar una adreça web i un missatge&quot;</span><span class="p">);</span><span class="w"> </span><span class="c1">// p.e.: localhost &quot;Hola don Pepito&quot;</span>
 </span><span id="__span-26-17"><a id="__codelineno-26-17" name="__codelineno-26-17" href="#__codelineno-26-17"></a><span class="w">            </span><span class="n">System</span><span class="p">.</span><span class="na">exit</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">);</span>
 </span><span id="__span-26-18"><a id="__codelineno-26-18" name="__codelineno-26-18" href="#__codelineno-26-18"></a><span class="w">        </span><span class="p">}</span>
 </span><span id="__span-26-19"><a id="__codelineno-26-19" name="__codelineno-26-19" href="#__codelineno-26-19"></a>
@@ -1071,9 +1071,80 @@ Com veiem, el mètode <code>accept</code> ha d'estar dins del bucle infinit a l'
 <p>Per a utilitzar aquest client amb el servidor de ressò, procedirem de la següent forma:</p>
 <ol>
 <li>Una vegada compilats els fitxers <code>ecoServer.java</code> i <code>ecoClient.java</code>, en una terminal obrirem el servidor, amb <code>java ecoServer</code>, i el deixarem funcionant en aquesta terminal.</li>
-<li>En una altra terminal, i en el mateix directori, invoquem el client, passant-li una missatge que el servidor estiga preparat per a respondre. Per exemple: <code>java ecoClient "Hola Don Pepito"</code>.</li>
+<li>En una altra terminal, i en el mateix directori, invoquem el client, passant-li una missatge que el servidor estiga preparat per a respondre. Per exemple: <code>java ecoClient localhost "Hola Don Pepito"</code>.</li>
 <li>Veurem com el servidor ens respon al missatge, i com a mostra a la primer terminal el <em>log</em> del quin ha anat fent</li>
 </ol>
+<div class="admonition note">
+<p class="admonition-title">Exercici pràctic 1: Consultes a SWAPI</p>
+<p>En aquest exercici pràctic implementaràs un Client-Server semblant a la de l'exemple anterior, però on el servidor accedirà a l'API d'Star Wars que ja vam conèixer en la unitat 2.</p>
+<p>Funcionament del servidor <strong><em>SwapiServer</em></strong> i el client <strong><em>SwapiClient</em></strong> amb sockets TCP:</p>
+<div class="language-text highlight"><pre><span></span><code> 1.  El client llig per teclat l&#39;identificador d&#39;un personatge (un número) i l&#39;envia al servidor (localhost). 
+ 2.  El servidor consulta https://swapi.dev/api/people/&lt;id&gt;/, extrau el nom, l&#39;altura i el pes, i els retorna al client en una sola línia.
+ 3.  El client mostra la resposta i acaba. El servidor tanca la connexió i queda a l&#39;espera del següent client.
+
+ Nota: SWAPI és una API REST oberta, no requereix autenticació i retorna JSON.
+</code></pre></div>
+<p>Què has d'implementar?</p>
+<ul>
+<li>En la carpeta de recursos d'aules tens disponible el fitxer SwapiServer.java, que has de completar i el fitxer SwapiClient.java ja implementat. </li>
+<li>Observaràs que el servidor ja te implementat l'accés a l'API. Sols has de completar els TO-DO del mètode listen() </li>
+</ul>
+<p>Exemples d'execució del servei:</p>
+<table>
+<thead>
+<tr>
+<th>Cas</th>
+<th>El client escriu</th>
+<th>Resposta que mostra el client</th>
+<th>Log del servidor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personatge que existeix</td>
+<td><code>1</code></td>
+<td><code>OK Luke Skywalker, 172 cm, 77 kg</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut: 1</code></td>
+</tr>
+<tr>
+<td>Un altre personatge</td>
+<td><code>4</code></td>
+<td><code>OK Darth Vader, 202 cm, 136 kg</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut: 4</code></td>
+</tr>
+<tr>
+<td>Un tercer personatge</td>
+<td><code>5</code></td>
+<td><code>OK Leia Organa, 150 cm, 49 kg</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut: 5</code></td>
+</tr>
+<tr>
+<td>No és un nombre</td>
+<td><code>abc</code></td>
+<td><code>ERR Identificador no vàlid</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut: abc</code></td>
+</tr>
+<tr>
+<td>Línia buida</td>
+<td><em>(Intro sense escriure res)</em></td>
+<td><code>ERR Identificador no vàlid</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut:</code></td>
+</tr>
+<tr>
+<td>Personatge inexistent</td>
+<td><code>9999</code></td>
+<td><code>ERR Personatge no trobat</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut: 9999</code></td>
+</tr>
+<tr>
+<td>Error amb SWAPI (sense xarxa o URL errònia)</td>
+<td><code>1</code></td>
+<td><code>ERR No s'ha pogut consultar SWAPI</code></td>
+<td><code>S'ha rebut la connexió</code> / <code>Rebut: 1</code></td>
+</tr>
+</tbody>
+</table>
+</div>
 
 
 
